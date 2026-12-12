@@ -12,7 +12,7 @@
 
 </div>
 
-I started in packaging and brand design, then learned to build what goes around the box: web apps, mobile apps and the automations behind them. I'm a CSE undergraduate at Northern University Bangladesh, working at [Zettops](https://zettops.com).
+I'm a Full-Stack Developer & Brand Designer, working at [Zettops](https://zettops.com). I started in packaging and brand design, then learned to build what goes around the box: web apps, mobile apps and the automations behind them. I'm also a CSE undergraduate at Northern University Bangladesh.
 
 <div align="center">
 <img src="assets/typing-line.svg" width="640" alt="Design the label, then build the store that sells it." />
@@ -30,7 +30,7 @@ I started in packaging and brand design, then learned to build what goes around 
 
 **Web** &nbsp; `React` `Next.js` `Node.js` `Express`
 
-**Mobile** &nbsp; `Flutter` `Dart`
+**Mobile** &nbsp; `Flutter` `Dart` `React Native`
 
 **Data** &nbsp; `SQLite` `MongoDB`
 
