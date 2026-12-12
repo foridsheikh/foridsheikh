@@ -1,120 +1,147 @@
 <div align="center">
-  <a href="https://forid.me">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1e2e,100:4d4dff&height=230&section=footer&text=MD%20FORID%20SHEIKH&fontSize=58&fontColor=ffffff&animation=fadeIn&desc=Full-Stack%20Developer%20and%20Brand%20Designer&descSize=20&descAlignY=75" alt="Md Forid Sheikh - Full-Stack Developer and Brand Designer" />
-  </a>
-</div>
 
-<p align="center">
-  <a href="https://forid.me"><img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=google-earth&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://zettops.com"><img src="https://img.shields.io/badge/Zettops-4d4dff?style=for-the-badge" alt="Zettops" /></a>
-  <a href="https://www.linkedin.com/in/foridsheikh"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.behance.net/foridsheikh"><img src="https://img.shields.io/badge/Behance-1769ff?style=for-the-badge&logo=behance&logoColor=white" alt="Behance" /></a>
-  <a href="mailto:sheikhforid138@gmail.com"><img src="https://img.shields.io/badge/Email-c14438?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://forid.me"><img src="assets/header-banner.svg" width="100%" alt="Md Forid Sheikh - Full-Stack Developer, AI Automation, Brand and UI Designer. Working at Zettops." /></a>
+
+<p>
+  <a href="https://forid.me"><img src="assets/link-portfolio.svg" height="34" alt="forid.me" /></a>
+  <a href="https://zettops.com"><img src="assets/link-zettops.svg" height="34" alt="zettops.com" /></a>
+  <a href="https://www.linkedin.com/in/foridsheikh"><img src="assets/link-linkedin.svg" height="34" alt="LinkedIn" /></a>
+  <a href="https://www.behance.net/foridsheikh"><img src="assets/link-behance.svg" height="34" alt="Behance" /></a>
+  <a href="mailto:sheikhforid138@gmail.com"><img src="assets/link-email.svg" height="34" alt="Email" /></a>
 </p>
 
----
-
-### >> About Me
-
-I'm Forid, a CSE undergraduate at Northern University Bangladesh. I started in packaging and brand design, and now I also build the software: web apps with React and Node.js, mobile apps with Flutter, and automations with n8n. I like taking one thing from the first sketch to a working product.
-
----
-
-### >> Where I Work
-
-| Role | Organisation | Period | Location |
-| :--- | :--- | :--- | :--- |
-| **Full-Stack Developer & Brand Designer** | [Zettops](https://zettops.com) | Dec 2026 - Present | Remote |
-| **Freelance Full-Stack & Packaging Designer** | Fiverr · Upwork · [Behance](https://www.behance.net/foridsheikh) | 4+ years in design | Remote |
-
----
-
-### >> Achievements & Leadership
-
-- **bdapps National Android Development Bootcamp (NADB 2026)** - built AI Sell Master BD.
-- **NASA Space Apps Challenge 2026**
-- **AgentX AI Prompting Competition**
-- **NUB Central Debate & Public Speaking Club** and **IEEE Student Branch** - contributor.
-
----
-
-### >> GitHub in Numbers
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=foridsheikh&hide_border=true&background=00000000&stroke=888888&ring=4d4dff&fire=4d4dff&currStreakLabel=4d4dff&sideLabels=888888&dates=888888&currStreakNum=4d4dff&sideNums=4d4dff" alt="Contribution streak" />
-  <img src="https://github-readme-stats.vercel.app/api?username=foridsheikh&show_icons=true&hide_border=true&bg_color=00000000&title_color=4d4dff&icon_color=4d4dff&text_color=888888" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=foridsheikh&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=4d4dff&text_color=888888" alt="Top languages" />
 </div>
 
----
+I started in packaging and brand design, then learned to build what goes around the box: web apps, mobile apps and the automations behind them. I'm a CSE undergraduate at Northern University Bangladesh, working at [Zettops](https://zettops.com).
 
-### >> Core Tech Stack
+<div align="center">
+<img src="assets/typing-line.svg" width="640" alt="Design the label, then build the store that sells it." />
+</div>
 
-**Web**
-`React` `Node.js` `Express` `JavaScript`
+## Two crafts, one person
 
-**Mobile**
-`Flutter` `Dart` `Firebase`
+<table>
+<tr>
+<th width="50%" align="left">Software &amp; AI engineering</th>
+<th width="50%" align="left">Brand, UI/UX &amp; packaging design</th>
+</tr>
+<tr>
+<td valign="top">
 
-**Data**
-`SQLite` `MongoDB` `SQL` `Python`
+**Web** &nbsp; `React` `Next.js` `Node.js` `Express`
 
-**Automation & AI**
-`n8n` `API integration` `AI-assisted workflows`
+**Mobile** &nbsp; `Flutter` `Dart`
 
-**Design**
-`Illustrator` `Photoshop` `Figma` `Packaging dielines` `Brand identity`
+**Data** &nbsp; `SQLite` `MongoDB`
 
----
+**Automation** &nbsp; `n8n` `Python`
 
-### >> Featured Projects
+</td>
+<td valign="top">
 
-#### Smart Workforce & Task Allocation System
+**Interface** &nbsp; `Figma` `UI/UX` `Design systems`
 
-Ranks people for each task by skill, workload, availability and deadline, and shows the reason for every score. Includes role-based access, a Kanban board, audit history and 106 integration tests.
+**Brand** &nbsp; `Illustrator` `Photoshop` `Identity`
+
+**Packaging** &nbsp; `Dielines` `Labels` `Pouches`
+
+**Presentation** &nbsp; `3D mockups`
+
+</td>
+</tr>
+</table>
+
+## Selected work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Smart Workforce
+Ranks people for each task by skill, workload, availability and deadline, and shows the reason for every score. Role-based access, Kanban board and 106 integration tests.
 
 `React 19` `Express` `SQLite`
 
-[Code](https://github.com/foridsheikh/smart_workflow-master)
+[View code →](https://github.com/foridsheikh/smart_workflow-master)
 
-#### Ledger Tracker
+</td>
+<td width="50%" valign="top">
 
+### Ledger Tracker
 A money ledger that keeps its data in your browser, with CSV import and export.
 
 `React` `SQLite WASM` `IndexedDB`
 
-[Live](https://ledger.habibullah.dev)
+[Open it →](https://ledger.habibullah.dev)
 
-#### AI Sell Master BD
+</td>
+</tr>
+<tr>
+<td valign="top">
 
-A mobile app for Facebook-based sellers: customers, orders, PDF invoices and subscriptions.
+### AI Sell Master BD
+A mobile app for Facebook-based sellers: customers, orders, PDF invoices and subscriptions. Built at bdapps NADB 2026.
 
 `Flutter` `Firebase` `PHP`
 
-#### End-to-End Machine Learning Pipeline
+</td>
+<td valign="top">
 
-A Python machine learning pipeline with its own logging and MongoDB Atlas as the data source.
+### ML Pipeline
+An end-to-end machine learning pipeline with its own logging and MongoDB Atlas as the data source.
 
 `Python` `MongoDB Atlas`
 
-[Code](https://github.com/foridsheikh/End-to-End-Machine-Learning-Project-)
+[View code →](https://github.com/foridsheikh/End-to-End-Machine-Learning-Project-)
 
-#### Start Crunch Potato Chips
+</td>
+</tr>
+<tr>
+<td valign="top">
 
-Commercial snack packaging, shown with 3D mockups.
+### Start Crunch
+Potato chips packaging, presented with 3D mockups.
 
-`Packaging design` `Illustrator` `Photoshop`
+`Illustrator` `Photoshop` `Packaging`
 
-[Case study](https://www.behance.net/gallery/253142099/Start-Crunch-Potato-Chips)
+[Case study →](https://www.behance.net/gallery/253142099/Start-Crunch-Potato-Chips)
+
+</td>
+<td valign="top">
+
+### More design work
+Packaging and brand projects on Behance, with 31,000+ project views and 7,400+ appreciations.
+
+`Pouch` `Label` `Box`
+
+[Browse the portfolio →](https://www.behance.net/foridsheikh)
+
+</td>
+</tr>
+</table>
+
+## Where I work
+
+| Role | At | Since |
+| :--- | :--- | :--- |
+| **Full-Stack Developer & Brand Designer** | [Zettops](https://zettops.com) | Dec 2026 |
+| **Freelance Full-Stack & Packaging Designer** | Fiverr · Upwork · Behance | 4+ years in design |
+
+## Beyond the desk
+
+bdapps National Android Development Bootcamp (NADB 2026) · NASA Space Apps Challenge 2026 · AgentX AI Prompting Competition · NUB Central Debate & Public Speaking Club · IEEE Student Branch
+
+## On GitHub
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=foridsheikh&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22d3ee&icon_color=818cf8&text_color=cbd5e1" height="165" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=foridsheikh&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=22d3ee&text_color=cbd5e1" height="165" alt="Top languages" />
+</div>
 
 ---
 
-### >> Let's Connect
+<div align="center">
 
-Open to freelance projects and full-time or remote roles. [Email me](mailto:sheikhforid138@gmail.com) or [book a call through Zettops](https://zettops.com/book-a-call).
+**Have a product to build or a brand to package?** [Email me](mailto:sheikhforid138@gmail.com) or [book a call](https://zettops.com/book-a-call).
 
----
-
-### >> Off the Clock
-
-When I'm not writing code, I'm usually in Illustrator, redrawing a label or fixing a dieline until it prints right.
+</div>
